@@ -3,7 +3,7 @@
 # scrape_tiktok() function takes a string variable as a parameter.
 # It expects a link of type "https://www.tiktok.com/@sample_user1234567".
 
-#Features:
+# Features:
 **Direct JSON Extraction:** Parses the `__UNIVERSAL_DATA_FOR_REHYDRATION__` script tag to access raw metrics without rendering the full UI.
 **Efficiency:** Uses the `requests` library for minimal resource consumption compared to headless browsers.
 
